@@ -1,8 +1,7 @@
-Welcome to Web Application Penetration testing repository. You will get help with OWASP standard  reference and well as Common Test Cases can be performed.
+Welcome to the Web Application Penetration Testing repository. You will get help with OWASP standard references, as well as common test cases that can be performed.
 
-## If you are begginer please follow the OWASP guide
+> If you are a beginner, please follow the OWASP guide.
 
-> Welcome to the Web Application Penetration Testing repository. Here, you'll find assistance with OWASP standard references as well as common test cases that can be performed.
 
  | S.N | Topic                                    | Link |
 |-----|------------------------------------------|------|
@@ -19,7 +18,7 @@ Welcome to Web Application Penetration testing repository. You will get help wit
 | 4.10| Business Logic Testing                    | [Click Here](https://owasp.org/www-project-web-security-testing-guide/v42/4-Web_Application_Security_Testing/10-Business_Logic_Testing/README) |
 | 4.11| Client-side Testing                       | [Click Here](https://owasp.org/www-project-web-security-testing-guide/v42/4-Web_Application_Security_Testing/11-Client-side_Testing/README) |
 
----
+
 
 
 | S.N | Topic                                    |Link |
@@ -29,11 +28,10 @@ Welcome to Web Application Penetration testing repository. You will get help wit
 ---
 
 
-# Vulnerabilities and Commit Information
 
->Note: The vulnerability resources are currently being updated and are a work in progress. Please check back soon for the latest information
-
----
+# Vulnerabilities Covered in Organization's VAPT
+Note: The vulnerabilities are listed based on my experiance and  common testing performed during VAPT engagements within organizations.
+>The vulnerability resources are currently being updated and are a work in progress. Please check back soon for the latest information.
 
 
 
@@ -41,6 +39,7 @@ Welcome to Web Application Penetration testing repository. You will get help wit
 |----------------------------------------------|------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------|
 | XSS                                          | [XSS](https://github.com/m14r41/PentestingEverything/tree/main/Web%20Applications/Vulnerabilities/XSS) | Injecting malicious scripts into web pages viewed by users. |
 | CORS                                         | [CORS](https://github.com/m14r41/PentestingEverything/tree/main/Web%20Applications/Vulnerabilities/CORS) | Insecure Cross-Origin Resource Sharing configurations that can lead to attacks. |
+| Deserialization                               | [Deserialization](https://github.com/m14r41/PentestingEverything/tree/main/Web%20Applications/Vulnerabilities/Deserialization%20Vulnerability) |Deserialization attacks. |
 | SQL Injection                                 | [SQL Injection](https://github.com/m14r41/PentestingEverything/tree/main/Web%20Applications/Vulnerabilities/SQL%20Injection) | Injecting SQL queries to manipulate databases. |
 | SSRF                                         | [SSRF](https://github.com/m14r41/PentestingEverything/tree/main/Web%20Applications/Vulnerabilities/SSRF) | Sending requests to unintended locations through server-side code. |
 | Directory Traversal                           | [Directory Traversal](https://github.com/m14r41/PentestingEverything/tree/main/Web%20Applications/Vulnerabilities/Directory%20Traversal) | Gaining unauthorized access to restricted directories and files. |
