@@ -70,6 +70,15 @@
         "code",
         "review"
       ]
+    },
+    {
+      "login": "Imojoy",
+      "name": "Imojoy",
+      "avatar_url": "https://avatars.githubusercontent.com/u/3386196?v=4",
+      "profile": "https://github.com/ImoJoy",
+      "contributions": [
+        "translation"
+      ]
     }
   ],
   "contributorsPerLine": 7,
